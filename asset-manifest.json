@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react_project1/static/css/main.2384b4fd.css",
+    "main.js": "/react_project1/static/js/main.72bf366b.js",
+    "static/media/friends.webp": "/react_project1/static/media/friends.22abd874b444f55cd86f.webp",
+    "index.html": "/react_project1/index.html",
+    "main.2384b4fd.css.map": "/react_project1/static/css/main.2384b4fd.css.map",
+    "main.72bf366b.js.map": "/react_project1/static/js/main.72bf366b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2384b4fd.css",
+    "static/js/main.72bf366b.js"
+  ]
+}
